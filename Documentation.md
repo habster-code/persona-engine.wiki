@@ -1,1 +1,0 @@
-You can read the documentation on using this Unity plugin.
