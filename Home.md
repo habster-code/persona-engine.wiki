@@ -1,2 +1,2 @@
-## What Is "Persona Engine"?
+## About Persona Engine
 Plugin "Persona Engine" was created for Unity.
