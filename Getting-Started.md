@@ -1,1 +1,2 @@
 ## Installation
+## Quick Setup
