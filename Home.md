@@ -7,6 +7,7 @@ Whether you’re building a detective mystery, a sprawling RPG, or an interactiv
 
 ## Key Features
 * **World Editor**: Create detailed world descriptions from a simple text prompt or write it yourself.
+
 * **Character Editor**: Flexible system with with ability to add custom fields, plus triggers for contextual reactions.
 * **Dialogue System**: Simple UI for talking to characters for example, featuring a typewriter effect, history and auto-save.
 * **Backend Management**: Switch between CPU, CUDA 12 and Vulkan directly in the editor, with automatic library selection at build time.
