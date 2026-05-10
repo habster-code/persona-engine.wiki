@@ -2,6 +2,8 @@
 The Model Settings window is where you configure the model and its runtime environment.
 ### 📥 Adding LLM to the Project
 1. Drag the desired .gguf file into the gray area.
+<img width="449" height="93" alt="image" src="https://github.com/user-attachments/assets/54a7df2a-07d4-4e8b-934d-f0871050a618" />
+
 2. Enter a new file name (if needed) and save the model – it will automatically be placed in the `Assets/StreamingAssets/Models` folder.
 > The time it takes to import a model depends on its size.
 3. After adding the model, you can select it from the LLM dropdown. You can add as many models as you like to the project, but only the selected one will be used for generation.
