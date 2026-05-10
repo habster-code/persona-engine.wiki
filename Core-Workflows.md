@@ -1,7 +1,7 @@
 ## 🧠 Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
 ### 📥 Adding LLM to the Project
-1. Drag the desired .gguf file into the gray area.
+1. Drag the .gguf file into this area ⬇.
 <img width="449" height="93" alt="image" src="https://github.com/user-attachments/assets/54a7df2a-07d4-4e8b-934d-f0871050a618" />
 
 2. Enter a new file name (if needed) and save the model – it will automatically be placed in the `Assets/StreamingAssets/Models` folder.
@@ -60,7 +60,9 @@ You can customize the model to your liking by adjusting various parameters. Thes
 
 > To automatically set the number of GPU layers and the context window size, enable the corresponding toggle — the system will automatically select the maximum available value.
 
-**Optimal values of parameters are automatically selected.**
+<img width="444" height="230" alt="image" src="https://github.com/user-attachments/assets/17d31042-afb0-44d3-88aa-a3cee249a3b4" />
+
+_Model Settings - Model parameters (optimal values)_
 
 ## 🗺World Settings
 In the World Settings window, you can either manually write a description of the game world, which will act as constraints for the language model, or generate it by enabling the **Generate description** checkbox.
