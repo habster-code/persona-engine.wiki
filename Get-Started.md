@@ -32,7 +32,7 @@ After completing the installation, you can verify the plugin's functionality in 
 
 2. From the dropdown list "LLM" choose tinyllama.gguf.
 
-3. In the Backend field choose backend (CPU _or_ CUDA12 (for Nvidia) _or_ Vulkan (for AMD etc.).
+3. From the dropdown list "Backend" choose backend (CPU, CUDA12 or Vulkan).
 
 4. Navigate to Assets/PersonaEngine/Demo/Scenes/DialogueScene.unity and load it.
 
