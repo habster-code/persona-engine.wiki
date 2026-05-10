@@ -17,13 +17,18 @@ Whether you’re building a detective mystery, a sprawling RPG, or an interactiv
 ## ⚙️System Requirements
 **Unity Version**
 
-Unity 2022.3 LTS
+* Unity 2022.3 LTS
+* Unity 6
 
 **Dependencies**
 
 * LlamaSharp (included in the package).
 * NuGetForUnity – required to install [additional .NET libraries](https://github.com/habster-code/persona-engine/wiki/Get-Started#installation-nugetforunity).
 * Standard Unity packages: UI Toolkit, TextMeshPro (included by default).
+
+**Operating System**
+
+Windows x64
 
 **Model**
 
