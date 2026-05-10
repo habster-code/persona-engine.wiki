@@ -15,3 +15,36 @@ Whether you’re building a detective mystery, a sprawling RPG, or an interactiv
 * **Build Optimization**: Unused models are automatically removed before the build, reducing the final game size.
 
 ## ⚙️System Requirements
+**Unity Version**
+
+Unity 2022.3 LTS
+
+**Dependencies**
+
+LlamaSharp 0.26.0 (included in the package)
+
+NuGetForUnity – required to install additional .NET libraries
+
+Standard Unity packages: UI Toolkit, TextMeshPro (included by default)
+
+Hardware
+
+Any modern CPU with AVX support (AVX2 recommended)
+
+Minimum 8 GB RAM (more for larger models)
+
+For GPU acceleration:
+
+CUDA 12 – NVIDIA GPU with compatible drivers
+
+Vulkan – AMD/Intel/NVIDIA GPU with Vulkan 1.2+ support
+
+Disk space depends on the size of the GGUF model you use
+
+Model
+
+Any GGUF model compatible with LlamaSharp
+
+A lightweight demo model TinyLlama-1.1B-Chat-Q4_K_M.gguf (~670 MB) is included for testing
+
+✅ Persona Engine works out of the box on most modern Windows PCs. The demo model runs on CPU with 8 GB RAM. For the best experience with larger models, an NVIDIA GPU with CUDA 12 and 16 GB RAM is recommended.
