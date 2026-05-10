@@ -1,5 +1,5 @@
 This section explains how to build your Unity project with Persona Engine, what happens during the build, and how the plugin ensures that only the necessary files end up in the final executable.
-## 🧹Automatic model filtering during build
+## 🧹Automatic model filtering
 Persona Engine includes a script called `BuildModelSelector` that runs automatically before and after every build. Its job is to keep your final game as small as possible:
 * **Before the build**: The script moves all `.gguf` files from `Assets/StreamingAssets/Models` to a temporary backup folder, except the model currently selected in the Model Settings window. If the selected model is not yet inside `Assets/StreamingAssets/Models`, the script copies it there first.
 
