@@ -38,3 +38,12 @@ After completing the installation, you can verify the plugin's functionality in 
 
 5. Start the scene (press Play) and click the button "Start Dialogue". A dialogue interface should appear and the character will respond.
 > The first response may take some time (anywhere from a few seconds to a couple of minutes) — this is normal. Subsequent replies will be generated faster.
+
+## 🔄Manual LlamaSharp Version Change
+If you want to use a different version of LlamaSharp (for example, a newer or older one than the version included with the plugin), follow the steps below:
+1. Remove the current LlamaSharp files:
+- `LlamaSharp.dll` and its corresponding `.meta` file from the `Assets/PersonaEngine/Plugins` folder.
+- All `.bytes` files from the following folders (the folders themselves can be kept):
+  - `Assets/StreamingAssets/LLamaBackends/Windows/CPU`
+  - `Assets/StreamingAssets/LLamaBackends/Windows/CUDA12`
+  - `Assets/StreamingAssets/LLamaBackends/Windows/Vulkan`
