@@ -1,4 +1,4 @@
-## Model Settings
+## 🧠 Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
 ### 📥 Adding LLM to the Project
 1. Drag the desired .gguf file into the gray area.
@@ -73,8 +73,8 @@ The generation parameters are exactly the same as in the [Model Settings](https:
 
 The description is saved to **WorldInfo.txt** in the `Assets/StreamingAssets` folder.
 
-## Characters Settings
-### Characters Description
+## 👥 Characters Settings
+### 👤 Characters Description
 The Characters Settings window lets you add as many character blocks as you need — each block represents a single character.
 
 A standard block contains:
@@ -82,12 +82,16 @@ A standard block contains:
 * **Character Description** - a free-form text field where you can write the character's full description (background, personality, appearance, etc.).
 * **Triggers** - keyword-reaction pairs. When the player mentions a **Keyword**, the LLM will adjust its behavior according to the corresponding **Reaction**. A character can have an unlimited number of triggers.
 
+<img width="575" height="566" alt="image" src="https://github.com/user-attachments/assets/3f332320-fd66-421e-9a98-2e104f109538" />
+
+_Characters Settings window - Character block_
+
 All saved character data is placed in the folder:
 `Assets/StreamingAssets/CharactersData/character_name/character_name.json`
 
 You can delete characters and their triggers directly from the same window. Deleting a character will also remove its entire folder.
 
-### Customizing Character Fields
+### ✏️ Customizing Character Fields
 If the default fields are not enough, you can add your own by clicking the **"Customize Fields"** button.  
 
 1. Click **"Add Field"** to create a new field.
@@ -97,7 +101,7 @@ If the default fields are not enough, you can add your own by clicking the **"Cu
 
 <img width="596" height="478" alt="image" src="https://github.com/user-attachments/assets/d3a42d65-1c31-40ce-9799-238e25c91b32" />
 
-_"Customize Character Fields" window_
+_Customize Character Fields window_
 
 The following field types are available:
 
