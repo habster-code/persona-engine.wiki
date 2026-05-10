@@ -14,18 +14,18 @@ NuGetForUnity is required to install the dependencies needed for Persona Engine 
 1. Download NuGetForUnity from the [official repository](https://github.com/GlitchEnzo/NuGetForUnity).
 After importing, a NuGet menu will appear in Unity's main menu also.
 2. Open **NuGet → Manage NuGet Packages** and install the dependencies in this list:
-* CommunityToolkit.HighPerformance
-* Microsoft.Bcl.AsyncInterfaces
-* Microsoft.Bcl.Numerics
-* Microsoft.Extensions.AI.Abstractions
-* Microsoft.Extensions.DependencyInjection.Abstractions
-* Microsoft.Extensions.Logging.Abstractions
-* System.Diagnostics.DiagnosticSource
-* System.IO.Pipelines
-* System.Numerics.Tensors
-* System.Runtime.CompilerServices.Unsafe
-* System.Text.Encodings.Web
-* System.Text.Json
+* CommunityToolkit.HighPerformance 8.4.0
+* Microsoft.Bcl.AsyncInterfaces 10.0.3
+* Microsoft.Bcl.Numerics 9.0.9
+* Microsoft.Extensions.AI.Abstractions 10.3.0
+* Microsoft.Extensions.DependencyInjection.Abstractions 9.0.9
+* Microsoft.Extensions.Logging.Abstractions 10.0.2
+* System.Diagnostics.DiagnosticSource 9.0.9
+* System.IO.Pipelines 9.0.9 
+* System.Numerics.Tensors 9.0.9
+* System.Runtime.CompilerServices.Unsafe 6.1.1 (if there is)
+* System.Text.Encodings.Web 9.0.9 
+* System.Text.Json 9.0.9
 
 After installation, the necessary .dll files must be moved to the `Assets/PersonaEngine/Plugins` folder.
 
