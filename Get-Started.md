@@ -2,7 +2,7 @@
 ### 🧩Installation Persona Engine
 You can install the plugin in one of two ways:
 * Unity Asset Store - 
-* GitHub - go to the [Releases](https://github.com/habster-code/persona-engine/releases) page, download the latest .unitypackage, drag it into the editor window or use Assets → Import Package → Custom Package….
+* GitHub - go to the [Releases](https://github.com/habster-code/persona-engine/releases) page, download the latest `.unitypackage`, drag it into the editor window or use `Assets → Import Package → Custom Package…`.
 
 After importing, a Persona Engine menu will appear in Unity's main menu.
 
@@ -24,26 +24,42 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web
 * System.Text.Json
 
-After installation, the necessary .dll files must be moved to the Assets/Plugins folder.
+After installation, the necessary .dll files must be moved to the `Assets/PersonaEngine/Plugins` folder.
 
 ## 🚀Quick Setup
 After completing the installation, you can verify the plugin's functionality in a few minutes.
-1. Open Persona Engine → Model Settings.
+1. Open **Persona Engine → Model Settings**.
 
 2. From the dropdown list "LLM" choose tinyllama.gguf.
 
 3. From the dropdown list "Backend" choose [backend ](https://github.com/habster-code/persona-engine/wiki/How%E2%80%91To-Guides#choosing-backend) (CPU, CUDA12 or Vulkan).
 
-4. Navigate to Assets/PersonaEngine/Demo/Scenes/DialogueScene.unity and load it.
+4. Navigate to `Assets/PersonaEngine/Demo/Scenes/DialogueScene.unity` and load it.
 
 5. Start the scene (press Play) and click the button "Start Dialogue". A dialogue interface should appear and the character will respond.
 > The first response may take some time (anywhere from a few seconds to a couple of minutes) — this is normal. Subsequent replies will be generated faster.
 
 ## 🔄Manual LlamaSharp Version Change
 If you want to use a different version of LlamaSharp (for example, a newer or older one than the version included with the plugin), follow the steps below:
-1. Remove the current LlamaSharp files:
-- `LlamaSharp.dll` and its corresponding `.meta` file from the `Assets/PersonaEngine/Plugins` folder.
+
+**1. Remove the current LlamaSharp files**:
+- `LlamaSharp.dll` file from the `Assets/PersonaEngine/Plugins` folder.
 - All `.bytes` files from the following folders (the folders themselves can be kept):
   - `Assets/StreamingAssets/LLamaBackends/Windows/CPU`
   - `Assets/StreamingAssets/LLamaBackends/Windows/CUDA12`
   - `Assets/StreamingAssets/LLamaBackends/Windows/Vulkan`
+
+**2. Install the desired version via NuGetForUnity:**
+- Open **NuGet → Manage NuGet Packages** (install the tool if it is not already installed, following [the installation instructions](url)).
+- Search for `LLamaSharp`, select the version you want, and install it.
+- Install the corresponding backends: `LLamaSharp.Backend.Cpu` (required), `LLamaSharp.Backend.Cuda12` and/or `LLamaSharp.Backend.Vulkan` (optional, depending on your hardware).
+
+**3. Move the native backend libraries:**
+- Locate the folder `Packages/LLamaSharp.Backend.Cpu` (and similarly for CUDA/Vulkan if installed).
+- Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`. **Important:** rename their extension from `.dll` to `.bytes`.
+
+**4. Place the new LlamaSharp.dll into the Plugins folder:**
+- Copy `LlamaSharp.dll` from the `Packages/LLamaSharp` folder to `Assets/PersonaEngine/Plugins`.
+- In the Unity Inspector, make sure that all platforms except **Editor** and **Standalone** are disabled for this file.
+
+**5. Restart the Unity Editor** and test the plugin in the demo scene.
