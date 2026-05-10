@@ -43,26 +43,27 @@ After completing the installation, you can verify the plugin's functionality in 
 If you want to use a different version of LlamaSharp (for example, a newer or older one than the version included with the plugin), follow the steps below:
 
 **1. Remove the current LlamaSharp files**:
-- `LlamaSharp.dll` file from the `Assets/PersonaEngine/Plugins` folder.
-- All `.bytes` files from the following folders (the folders themselves can be kept):
-  - `Assets/StreamingAssets/LLamaBackends/Windows/CPU`
-  - `Assets/StreamingAssets/LLamaBackends/Windows/CUDA12`
-  - `Assets/StreamingAssets/LLamaBackends/Windows/Vulkan`
+* `LlamaSharp.dll` file from the `Assets/PersonaEngine/Plugins` folder.
+* All `.bytes` files from the following folders (the folders themselves can be kept):
+  * `Assets/StreamingAssets/LLamaBackends/Windows/CPU`
+  * `Assets/StreamingAssets/LLamaBackends/Windows/CUDA12`
+  * `Assets/StreamingAssets/LLamaBackends/Windows/Vulkan`
 
 **2. Install the desired version via NuGetForUnity:**
 - Open **NuGet → Manage NuGet Packages** (install the tool if it is not already installed, following [the installation instructions](https://github.com/habster-code/persona-engine/wiki/Get-Started#installation-nugetforunity)).
-- Search for `LLamaSharp`, select the version you want, and install it.
-- Install the corresponding backends: `LLamaSharp.Backend.Cpu` (required), `LLamaSharp.Backend.Cuda12` and/or `LLamaSharp.Backend.Vulkan` (optional, depending on your hardware).
+* Search for `LLamaSharp`, select the version you want, and install it.
+* Install the corresponding backends: `LLamaSharp.Backend.Cpu` (required), `LLamaSharp.Backend.Cuda12` and/or `LLamaSharp.Backend.Vulkan` (optional, depending on your hardware).
 
 **3. Move the native backend libraries:**
-- Locate the folder `Packages/LLamaSharp.Backend.Cpu` (and similarly for CUDA/Vulkan if installed).
-- Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`.
+* Locate the folder `Packages/LLamaSharp.Backend.Cpu` (and similarly for CUDA/Vulkan if installed).
+* Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`.
 > **Important:** Rename their extension from `.dll` to `.bytes`.
 
 > If the `ggml-cpu.dll` is missing from the Vulkan and CUDA backend folders, copy it from the CPU backend folder. If the system displays errors or the model does not respond, try changing the name of `llama.dll` to `libllama.dll`.
 
 **4. Place the new LlamaSharp.dll into the Plugins folder:**
-- Copy `LlamaSharp.dll` from the `Packages/LLamaSharp` folder to `Assets/PersonaEngine/Plugins`.
-- In the Unity Inspector, make sure that **Editor** and **Standalone** are enabled.
+* Copy `LlamaSharp.dll` from the `Assets/Packages/LLamaSharp` folder to `Assets/PersonaEngine/Plugins`.
+* In the Unity Inspector, make sure that **Editor** and **Standalone** are enabled.
+* After that, delete the duplicates from the `Assets/Packages` folder.
 
 **5. Restart the Unity Editor** and test the plugin in the demo scene.
