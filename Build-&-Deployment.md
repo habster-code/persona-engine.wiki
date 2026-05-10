@@ -1,2 +1,23 @@
 This section explains how to build your Unity project with Persona Engine, what happens during the build, and how the plugin ensures that only the necessary files end up in the final executable.
 ### Automatic model filtering during build
+Persona Engine includes a script called `BuildModelSelector` that runs automatically before and after every build. Its job is to keep your final game as small as possible:
+* **Before the build**: The script moves all `.gguf` files from `Assets/StreamingAssets/Models` to a temporary backup folder, except the model currently selected in the Model Settings window. If the selected model is not yet inside `Assets/StreamingAssets/Models`, the script copies it there first.
+
+* **After the build (or if the build fails)**: All previously moved models are restored to their original location, so nothing is lost in the editor.
+
+This means you can keep multiple models in your project for testing, but only one will be packaged into the final game.
+
+## What ends up in the final build
+* All Runtime/ scripts of Persona Engine.
+
+* The UIDocument assets and the UI Toolkit theme (.tss file).
+
+* The contents of StreamingAssets, including:
+
+* * The selected GGUF model (only one).
+
+* The native backend libraries (.bytes files) for CPU, CUDA 12, and Vulkan.
+
+* WorldInfo.txt (the world description).
+
+* CharactersData/ (all character JSON files).
