@@ -123,3 +123,5 @@ The following field types are available:
 Added fields can be removed by clicking the ❌ button. 
 
 You can add as many custom fields as you need.
+
+## First Dialogue Scene
