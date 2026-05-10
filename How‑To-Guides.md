@@ -1,6 +1,6 @@
 ## 🧠Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
-### 📥Adding LLM to the Project
+### 📥Adding LLM to the project
 1. Drag the .gguf file into this area ⬇.
 <img width="449" height="93" alt="image" src="https://github.com/user-attachments/assets/54a7df2a-07d4-4e8b-934d-f0871050a618" />
 
@@ -8,7 +8,7 @@ The Model Settings window is where you configure the model and its runtime envir
 > The time it takes to import a model depends on its size.
 3. After adding the model, you can select it from the LLM dropdown. You can add as many models as you like to the project, but only the selected one will be used for generation.
 
-### ⚙Choosing Backend
+### ⚙Choosing backend
 You can choose one of three backends to run the model:
 
 **CPU**:
@@ -43,7 +43,7 @@ You can choose one of three backends to run the model:
 
 ➖ mot as widely tested as CUDA
 
-### 🎛Choosing Model Parameters
+### 🎛Choosing model parameters
 You can customize the model to your liking by adjusting various parameters. These settings are applied globally to the model.
 
 * **Temperature**: Controls randomness: lower values (e.g., 0.2) make output focused and deterministic, higher values (e.g., 1.2) make it more creative and varied.
