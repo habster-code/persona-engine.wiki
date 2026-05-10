@@ -92,7 +92,7 @@ If the default fields are not enough, you can add your own by clicking the **"Cu
 
 1. Click **"Add Field"** to create a new field.
 2. Enter **name** of the field and select **type**.
-> Each field must be given a meaningful name that reflects its purpose.
+> Each field must be given a meaningful name that reflects its purpose for your convenience.
 3. Click **"Apply & Close"** to save them to the character block and close this window.
 
 The following field types are available:
@@ -103,4 +103,6 @@ The following field types are available:
 * **Float** – a decimal number input.  
 * **Toggle** – a checkbox (on/off).  
 * **Dropdown** – a drop‑down list (comma‑separated).  
-* **Radio Button** – a group of radio buttons (comma‑separated).  
+* **Radio Button** – a group of radio buttons (comma‑separated).
+
+Added fields can be removed by clicking the ❌ button. 
