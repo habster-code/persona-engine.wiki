@@ -56,10 +56,11 @@ If you want to use a different version of LlamaSharp (for example, a newer or ol
 
 **3. Move the native backend libraries:**
 - Locate the folder `Packages/LLamaSharp.Backend.Cpu` (and similarly for CUDA/Vulkan if installed).
-- Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`. **Important:** rename their extension from `.dll` to `.bytes`.
+- Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`.
+> **Important:** Rename their extension from `.dll` to `.bytes`.
 
 **4. Place the new LlamaSharp.dll into the Plugins folder:**
 - Copy `LlamaSharp.dll` from the `Packages/LLamaSharp` folder to `Assets/PersonaEngine/Plugins`.
-- In the Unity Inspector, make sure that all platforms except **Editor** and **Standalone** are disabled for this file.
+- In the Unity Inspector, make sure that **Editor** and **Standalone** are enabled.
 
 **5. Restart the Unity Editor** and test the plugin in the demo scene.
