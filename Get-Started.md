@@ -23,11 +23,8 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Diagnostics.DiagnosticSource 9.0.9
 * System.IO.Pipelines 9.0.9 
 * System.Numerics.Tensors 9.0.9
-* System.Runtime.CompilerServices.Unsafe 6.1.1 (if there is)
 * System.Text.Encodings.Web 9.0.9 
-* System.Text.Json 9.0.9
-
-After installation, the necessary .dll files (`lib` folder) must be moved to the `Assets/PersonaEngine/Plugins` folder.
+* System.Text.Json 9.0.9 
 
 ## 🚀Quick Setup
 After completing the installation, you can verify the plugin's functionality in a few minutes.
