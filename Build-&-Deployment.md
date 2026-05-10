@@ -1,1 +1,2 @@
-_to be soon..._
+This section explains how to build your Unity project with Persona Engine, what happens during the build, and how the plugin ensures that only the necessary files end up in the final executable.
+### Automatic model filtering during build
