@@ -95,9 +95,14 @@ If the default fields are not enough, you can add your own by clicking the **"Cu
 > Each field must be given a meaningful name that reflects its purpose for your convenience.
 3. Click **"Apply & Close"** to save them to the character block and close this window.
 
+<img width="596" height="478" alt="image" src="https://github.com/user-attachments/assets/d3a42d65-1c31-40ce-9799-238e25c91b32" />
+
+_"Customize Character Fields" window_
+
 The following field types are available:
 
-* **TextLine** – a single line text input.  
+* **TextLine** – a single line text input.
+ 
 * **TextArea** – a multiline text area for longer content.  
 * **Integer** – a whole number input.  
 * **Float** – a decimal number input.  
@@ -106,3 +111,5 @@ The following field types are available:
 * **Radio Button** – a group of radio buttons (comma‑separated).
 
 Added fields can be removed by clicking the ❌ button. 
+
+You can add as many custom fields as you need.
