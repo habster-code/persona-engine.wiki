@@ -21,7 +21,7 @@ Unity 2022.3 LTS
 
 **Dependencies**
 
-* LlamaSharp 0.26.0 (included in the package).
+* LlamaSharp (included in the package).
 * NuGetForUnity – required to install [additional .NET libraries](https://github.com/habster-code/persona-engine/wiki/Get-Started#installation-nugetforunity).
 * Standard Unity packages: UI Toolkit, TextMeshPro (included by default).
 
