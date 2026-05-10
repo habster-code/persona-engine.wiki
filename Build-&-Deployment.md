@@ -16,3 +16,5 @@ The final build includes:
   * the native backend libraries (`.bytes` files) for CPU, CUDA 12 and Vulkan,
   * `WorldInfo.txt` (the world description),
   * `CharactersData/` (all character JSON files).
+
+At runtime, the `BackendSelection` detects the player’s hardware and copies the appropriate backend libraries next to the executable, ensuring the game runs with the best available performance (CPU, CUDA, or Vulkan). The other backends remain unused in `StreamingAssets`.
