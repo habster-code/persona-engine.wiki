@@ -2,7 +2,7 @@
 The Model Settings window is where you configure the model and its runtime environment.
 ### 📥 Adding LLM to the Project
 1. Drag the desired .gguf file into the gray area.
-2. Enter a new file name (if needed) and save the model – it will automatically be placed in the Assets/StreamingAssets/Models folder.
+2. Enter a new file name (if needed) and save the model – it will automatically be placed in the `Assets/StreamingAssets/Models` folder.
 > The time it takes to import a model depends on its size.
 3. After adding the model, you can select it from the LLM dropdown. You can add as many models as you like to the project, but only the selected one will be used for generation.
 
@@ -60,16 +60,32 @@ You can customize the model to your liking by adjusting various parameters. Thes
 
 **Optimal values of parameters are automatically selected.**
 
-## World Settings
-In the World Settings window, you can either manually write a description of the game world, which will act as constraints for the language model, or generate it.
+## 🗺World Settings
+In the World Settings window, you can either manually write a description of the game world, which will act as constraints for the language model, or generate it by enabling the **Generate description** checkbox.
+
+<img width="551" height="207" alt="image" src="https://github.com/user-attachments/assets/f4396c67-f098-4fe6-944b-a42be0e88561" />
 
 The generation parameters are exactly the same as in the [Model Settings](https://github.com/habster-code/persona-engine/wiki/Core-Workflows/_edit#model-settings) window, with the exception of two text fields:
-* Positive Prompt – describes what the generated world should contain or focus on (theme, genre, key elements, mood).
-* Negative Prompt – specifies what should be avoided in the generated text (unwanted topics, styles, or content).
+* **Positive Prompt** – describes what the generated world should contain or focus on (theme, genre, key elements, mood).
+* **Negative Prompt** – specifies what should be avoided in the generated text (unwanted topics, styles, or content).
 
-The description is saved to WorldInfo.txt in the Assets/StreamingAssets folder.
+<img width="547" height="295" alt="image" src="https://github.com/user-attachments/assets/33a58701-f13b-428f-8ef8-908bfd8d8b99" />
+
+The description is saved to **WorldInfo.txt** in the `Assets/StreamingAssets` folder.
 
 ## Characters Settings
+### Characters Description
+The Characters Settings window lets you add as many character blocks as you need — each block represents a single character.
 
-## Customizing Character Fields
+A standard block contains:
+* **Name** - the character's name
+* **Character Description** - a free-form text field where you can write the character's full description (background, personality, appearance, etc.)
+* **Triggers** - keyword-reaction pairs. When the player mentions a **Keyword**, the LLM will adjust its behavior according to the corresponding **Reaction**. A character can have an unlimited number of triggers.
+
+All saved character data is placed in the folder:
+`Assets/StreamingAssets/CharactersData/character_name/character_name.json`
+
+You can delete characters and their triggers directly from the same window. Deleting a character will also remove its entire folder.
+
+### Customizing Character Fields
 
