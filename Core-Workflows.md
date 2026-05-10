@@ -1,12 +1,12 @@
 ## Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
-### Adding LLM to the project
+### Adding LLM to the Project
 1. Drag the desired .gguf file into the gray area.
 2. Enter a new file name (if needed) and save the model – it will automatically be placed in the Assets/StreamingAssets/Models folder.
 > The time it takes to import a model depends on its size.
 3. After adding the model, you can select it from the LLM dropdown. You can add as many models as you like to the project, but only the selected one will be used for generation.
 
-### Choosing a Backend
+### Choosing Backend
 You can choose one of three backends to run the model:
 
 **CPU**:
@@ -41,7 +41,7 @@ You can choose one of three backends to run the model:
 
 ➖ mot as widely tested as CUDA
 
-### Model Parameters
+### Choosing Model Parameters
 You can customize the model to your liking by adjusting various parameters. These settings are applied globally to the model.
 
 **Temperature**
@@ -70,7 +70,7 @@ The number of tokens the model can “remember” at once. It must be larger tha
 
 > To automatically set the number of GPU layers and the context window size, enable the corresponding toggle — the system will automatically select the maximum available value.
 
-Optimal values of parameters are automatically selected yet.
+**Optimal values of parameters are automatically selected yet.**
 
 ## World Settings
 ## Characters Settings
