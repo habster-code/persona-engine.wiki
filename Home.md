@@ -23,7 +23,7 @@ Unity 2022.3 LTS
 
 LlamaSharp 0.26.0 (included in the package)
 
-NuGetForUnity – required to install additional .NET libraries
+NuGetForUnity – required to [text](url)install additional .NET libraries
 
 Standard Unity packages: UI Toolkit, TextMeshPro (included by default)
 
