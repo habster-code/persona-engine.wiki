@@ -1,6 +1,6 @@
-## 🧠 Model Settings
+## 🧠Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
-### 📥 Adding LLM to the Project
+### 📥Adding LLM to the Project
 1. Drag the .gguf file into this area ⬇.
 <img width="449" height="93" alt="image" src="https://github.com/user-attachments/assets/54a7df2a-07d4-4e8b-934d-f0871050a618" />
 
@@ -8,7 +8,7 @@ The Model Settings window is where you configure the model and its runtime envir
 > The time it takes to import a model depends on its size.
 3. After adding the model, you can select it from the LLM dropdown. You can add as many models as you like to the project, but only the selected one will be used for generation.
 
-### ⚙ Choosing Backend
+### ⚙Choosing Backend
 You can choose one of three backends to run the model:
 
 **CPU**:
@@ -43,7 +43,7 @@ You can choose one of three backends to run the model:
 
 ➖ mot as widely tested as CUDA
 
-### 🎛 Choosing Model Parameters
+### 🎛Choosing Model Parameters
 You can customize the model to your liking by adjusting various parameters. These settings are applied globally to the model.
 
 * **Temperature**: Controls randomness: lower values (e.g., 0.2) make output focused and deterministic, higher values (e.g., 1.2) make it more creative and varied.
@@ -75,15 +75,17 @@ The generation parameters are exactly the same as in the [Model Settings](https:
 
 <img width="547" height="295" alt="image" src="https://github.com/user-attachments/assets/33a58701-f13b-428f-8ef8-908bfd8d8b99" />
 
+_World Settings - Model parameters_
+
 The description is saved to **WorldInfo.txt** in the `Assets/StreamingAssets` folder.
 
-## 👥 Characters Settings
-### 👤 Characters Description
+## 👥Characters Settings
+### 👤Characters Description
 The Characters Settings window lets you add as many character blocks as you need — each block represents a single character.
 
 A standard block contains:
-* **Name** - the character's name.
-* **Character Description** - a free-form text field where you can write the character's full description (background, personality, appearance, etc.).
+* **Name** - text field for character's name.
+* **Character Description** - free-form text field for character's full description (background, personality, appearance, etc.).
 * **Triggers** - keyword-reaction pairs. When the player mentions a **Keyword**, the LLM will adjust its behavior according to the corresponding **Reaction**. A character can have an unlimited number of triggers.
 
 <img width="575" height="566" alt="image" src="https://github.com/user-attachments/assets/3f332320-fd66-421e-9a98-2e104f109538" />
@@ -95,7 +97,7 @@ All saved character data is placed in the folder:
 
 You can delete characters and their triggers directly from the same window. Deleting a character will also remove its entire folder.
 
-### ✏️ Customizing Character Fields
+### ✏️Customizing Character Fields
 If the default fields are not enough, you can add your own by clicking the **"Customize Fields"** button.  
 
 1. Click **"Add Field"** to create a new field.
