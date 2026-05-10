@@ -23,5 +23,17 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web
 * System.Text.Json
 
-If editor 
+After installation, the necessary .dll files must be moved to the Assets/Plugins folder.
+
 ## Quick Setup
+After completing the installation, you can verify the plugin's functionality in a few minutes.
+1. Open Persona Engine → Model Settings.
+
+2. From the dropdown list "LLM" choose tinyllama.gguf.
+
+3. In the Backend field choose backend (CPU _or_ CUDA12 (for Nvidia) _or_ Vulkan (for AMD etc.).
+
+4. Navigate to Assets/PersonaEngine/Demo/Scenes/DialogueScene.unity and load it.
+
+5. Start the scene (press Play) and click the button "Start Dialogue". A dialogue interface should appear and the character will respond.
+> The first response may take some time (anywhere from a few seconds to a couple of minutes) — this is normal. Subsequent replies will be generated faster.
