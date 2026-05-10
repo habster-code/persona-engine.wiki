@@ -1,12 +1,12 @@
-## Installation
-### Installation Persona Engine
+## 📥Installation
+### 🧩Installation Persona Engine
 You can install the plugin in one of two ways:
 * Unity Asset Store - 
 * GitHub - go to the [Releases](https://github.com/habster-code/persona-engine/releases) page, download the latest .unitypackage, drag it into the editor window or use Assets → Import Package → Custom Package….
 
 After importing, a Persona Engine menu will appear in Unity's main menu.
 
-### Installation NuGetForUnity
+### 📚Installation NuGetForUnity
 NuGetForUnity is required to install the dependencies needed for Persona Engine to work.
 1. Download NuGetForUnity from the [official repository](https://github.com/GlitchEnzo/NuGetForUnity).
 After importing, a NuGet menu will appear in Unity's main menu also.
@@ -26,7 +26,7 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 
 After installation, the necessary .dll files must be moved to the Assets/Plugins folder.
 
-## Quick Setup
+## 🚀Quick Setup
 After completing the installation, you can verify the plugin's functionality in a few minutes.
 1. Open Persona Engine → Model Settings.
 
