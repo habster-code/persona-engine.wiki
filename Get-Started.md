@@ -27,7 +27,7 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web 9.0.9 
 * System.Text.Json 9.0.9
 
-After installation, the necessary .dll files must be moved to the `Assets/PersonaEngine/Plugins` folder.
+After installation, the necessary .dll files (`lib` folder) must be moved to the `Assets/PersonaEngine/Plugins` folder.
 
 ## 🚀Quick Setup
 After completing the installation, you can verify the plugin's functionality in a few minutes.
