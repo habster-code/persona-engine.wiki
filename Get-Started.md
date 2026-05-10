@@ -32,7 +32,7 @@ After completing the installation, you can verify the plugin's functionality in 
 
 2. From the dropdown list "LLM" choose tinyllama.gguf.
 
-3. From the dropdown list "Backend" choose backend (CPU, CUDA12 or Vulkan).
+3. From the dropdown list "Backend" choose [backend ](https://github.com/habster-code/persona-engine/wiki/How%E2%80%91To-Guides#choosing-backend) (CPU, CUDA12 or Vulkan).
 
 4. Navigate to Assets/PersonaEngine/Demo/Scenes/DialogueScene.unity and load it.
 
