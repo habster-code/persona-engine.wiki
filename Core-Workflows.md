@@ -78,8 +78,8 @@ The description is saved to **WorldInfo.txt** in the `Assets/StreamingAssets` fo
 The Characters Settings window lets you add as many character blocks as you need — each block represents a single character.
 
 A standard block contains:
-* **Name** - the character's name
-* **Character Description** - a free-form text field where you can write the character's full description (background, personality, appearance, etc.)
+* **Name** - the character's name.
+* **Character Description** - a free-form text field where you can write the character's full description (background, personality, appearance, etc.).
 * **Triggers** - keyword-reaction pairs. When the player mentions a **Keyword**, the LLM will adjust its behavior according to the corresponding **Reaction**. A character can have an unlimited number of triggers.
 
 All saved character data is placed in the folder:
@@ -88,4 +88,19 @@ All saved character data is placed in the folder:
 You can delete characters and their triggers directly from the same window. Deleting a character will also remove its entire folder.
 
 ### Customizing Character Fields
+If the default fields are not enough, you can add your own by clicking the **"Customize Fields"** button.  
 
+1. Click **"Add Field"** to create a new field.
+2. Enter **name** of the field and select **type**.
+> Each field must be given a meaningful name that reflects its purpose.
+3. Click **"Apply & Close"** to save them to the character block and close this window.
+
+The following field types are available:
+
+* **TextLine** – a single line text input.  
+* **TextArea** – a multiline text area for longer content.  
+* **Integer** – a whole number input.  
+* **Float** – a decimal number input.  
+* **Toggle** – a checkbox (on/off).  
+* **Dropdown** – a drop‑down list (comma‑separated).  
+* **Radio Button** – a group of radio buttons (comma‑separated).  
