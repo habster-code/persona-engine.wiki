@@ -58,9 +58,17 @@ You can customize the model to your liking by adjusting various parameters. Thes
 
 > To automatically set the number of GPU layers and the context window size, enable the corresponding toggle — the system will automatically select the maximum available value.
 
-**Optimal values of parameters are automatically selected yet.**
+**Optimal values of parameters are automatically selected.**
 
 ## World Settings
+In the World Settings window, you can either manually write a description of the game world, which will act as constraints for the language model, or generate it.
+
+The generation parameters are exactly the same as in the [Model Settings](https://github.com/habster-code/persona-engine/wiki/Core-Workflows/_edit#model-settings) window, with the exception of two text fields:
+* Positive Prompt – describes what the generated world should contain or focus on (theme, genre, key elements, mood).
+* Negative Prompt – specifies what should be avoided in the generated text (unwanted topics, styles, or content).
+
+The description is saved to WorldInfo.txt in the Assets/StreamingAssets folder.
+
 ## Characters Settings
 
 ## Customizing Character Fields
