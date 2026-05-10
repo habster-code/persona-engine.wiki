@@ -59,6 +59,8 @@ If you want to use a different version of LlamaSharp (for example, a newer or ol
 - Copy all `.dll` files from those folders into the matching subfolders of `StreamingAssets/LLamaBackends/Windows`.
 > **Important:** Rename their extension from `.dll` to `.bytes`.
 
+> If the `ggml-cpu.dll` is missing from the Vulkan and CUDA backend folders, copy it from the CPU backend folder.
+
 **4. Place the new LlamaSharp.dll into the Plugins folder:**
 - Copy `LlamaSharp.dll` from the `Packages/LLamaSharp` folder to `Assets/PersonaEngine/Plugins`.
 - In the Unity Inspector, make sure that **Editor** and **Standalone** are enabled.
