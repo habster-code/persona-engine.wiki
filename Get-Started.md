@@ -10,7 +10,7 @@ After importing, a Persona Engine menu will appear in Unity's main menu.
 NuGetForUnity is required to install the dependencies needed for Persona Engine to work.
 1. Download NuGetForUnity from the [official repository](https://github.com/GlitchEnzo/NuGetForUnity).
 After importing, a NuGet menu will appear in Unity's main menu also.
-2. Install the dependencies listed in this list:
+2. Open **NuGet → Manage NuGet Packages** and install the dependencies in this list:
 * CommunityToolkit.HighPerformance
 * Microsoft.Bcl.AsyncInterfaces
 * Microsoft.Bcl.Numerics
@@ -50,7 +50,7 @@ If you want to use a different version of LlamaSharp (for example, a newer or ol
   - `Assets/StreamingAssets/LLamaBackends/Windows/Vulkan`
 
 **2. Install the desired version via NuGetForUnity:**
-- Open **NuGet → Manage NuGet Packages** (install the tool if it is not already installed, following [the installation instructions](url)).
+- Open **NuGet → Manage NuGet Packages** (install the tool if it is not already installed, following [the installation instructions](https://github.com/habster-code/persona-engine/wiki/Get-Started#installation-nugetforunity)).
 - Search for `LLamaSharp`, select the version you want, and install it.
 - Install the corresponding backends: `LLamaSharp.Backend.Cpu` (required), `LLamaSharp.Backend.Cuda12` and/or `LLamaSharp.Backend.Vulkan` (optional, depending on your hardware).
 
