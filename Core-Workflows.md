@@ -1,6 +1,6 @@
 ## Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
-### Adding LLM to the Project
+### Adding LLM to the project
 1. Drag the desired .gguf file into the gray area.
 2. Enter a new file name (if needed) and save the model – it will automatically be placed in the Assets/StreamingAssets/Models folder.
 > The time it takes to import a model depends on its size.
@@ -41,8 +41,38 @@ You can choose one of three backends to run the model:
 
 ➖ mot as widely tested as CUDA
 
-## World Settings
+### Model Parameters
+You can customize the model to your liking by adjusting various parameters. These settings are applied globally to the model.
 
+**Temperature**
+
+Controls randomness: lower values (e.g., 0.2) make output focused and deterministic, higher values (e.g., 1.2) make it more creative and varied.
+
+**Top-P (Nucleus Sampling)**
+
+Limits token selection to the smallest set whose cumulative probability reaches P. A value of 0.9 means only the most likely tokens making up 90% of the probability mass are considered.
+
+**Frequency Penalty**
+
+Reduces the probability of tokens that have already appeared in the response, discouraging word and phrase repetition.
+
+**Presence Penalty**
+
+Reduces the probability of tokens that have appeared at all, encouraging the model to bring up new topics.
+
+**Max Tokens**
+
+The maximum number of new tokens the model can generate in a single response (does not include the prompt).
+
+**Context Size**
+
+The number of tokens the model can “remember” at once. It must be larger than the prompt + response length, but smaller values save memory and speed up generation.
+
+> To automatically set the number of GPU layers and the context window size, enable the corresponding toggle — the system will automatically select the maximum available value.
+
+Optimal values of parameters are automatically selected yet.
+
+## World Settings
 ## Characters Settings
 
 ## Customizing Character Fields
