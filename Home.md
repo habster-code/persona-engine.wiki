@@ -21,30 +21,14 @@ Unity 2022.3 LTS
 
 **Dependencies**
 
-LlamaSharp 0.26.0 (included in the package)
+* LlamaSharp 0.26.0 (included in the package).
+* NuGetForUnity – required to install [additional .NET libraries](https://github.com/habster-code/persona-engine/wiki/Get-Started#installation-nugetforunity).
+* Standard Unity packages: UI Toolkit, TextMeshPro (included by default).
 
-NuGetForUnity – required to [text](url)install additional .NET libraries
+**Model**
 
-Standard Unity packages: UI Toolkit, TextMeshPro (included by default)
+Any GGUF model [compatible](https://scisharp.github.io/LLamaSharp/0.25.0/QuickStart/#model-preparation) with LlamaSharp. A lightweight demo model TinyLlama-1.1B-Chat-Q4_K_M.gguf (~670 MB) is included for testing.
 
-Hardware
+✅ Persona Engine works out of the box on most modern Windows PCs.
 
-Any modern CPU with AVX support (AVX2 recommended)
-
-Minimum 8 GB RAM (more for larger models)
-
-For GPU acceleration:
-
-CUDA 12 – NVIDIA GPU with compatible drivers
-
-Vulkan – AMD/Intel/NVIDIA GPU with Vulkan 1.2+ support
-
-Disk space depends on the size of the GGUF model you use
-
-Model
-
-Any GGUF model compatible with LlamaSharp
-
-A lightweight demo model TinyLlama-1.1B-Chat-Q4_K_M.gguf (~670 MB) is included for testing
-
-✅ Persona Engine works out of the box on most modern Windows PCs. The demo model runs on CPU with 8 GB RAM. For the best experience with larger models, an NVIDIA GPU with CUDA 12 and 16 GB RAM is recommended.
+> _For the best experience with larger models, an NVIDIA GPU with CUDA 12 and 16 GB RAM is recommended._
