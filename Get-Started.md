@@ -8,6 +8,9 @@ After importing, a Persona Engine menu will appear in Unity's main menu.
 
 ### 📚Installation NuGetForUnity
 NuGetForUnity is required to install the dependencies needed for Persona Engine to work.
+
+> **Important!** Before installation, check if `.NET Framework` is selected in the settings. Unity automatically sets `.NET Standard 2.1`, which prevents NuGet from working. Go to `Edit → Project Settings → Player → Other Settings → Api Compatibility Level`. After changing the setting, restart the editor.
+
 1. Download NuGetForUnity from the [official repository](https://github.com/GlitchEnzo/NuGetForUnity).
 After importing, a NuGet menu will appear in Unity's main menu also.
 2. Open **NuGet → Manage NuGet Packages** and install the dependencies in this list:
