@@ -1,7 +1,7 @@
 ## 📥Installation
 ### 🧩Installation Persona Engine
 You can install the plugin in one of two ways:
-* Unity Asset Store - 
+* Unity Asset Store - _to be soon_
 * GitHub - go to the [Releases](https://github.com/habster-code/persona-engine/releases) page, download the latest `.unitypackage`, drag it into the editor window or use `Assets → Import Package → Custom Package…`.
 
 After importing, a Persona Engine menu will appear in Unity's main menu.
