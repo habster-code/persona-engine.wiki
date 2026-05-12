@@ -39,4 +39,4 @@ Any GGUF model [compatible](https://scisharp.github.io/LLamaSharp/0.25.0/QuickSt
 > _For the best experience with larger models, an NVIDIA GPU with CUDA 12 and 16 GB RAM is recommended._
 
 ## 🎮Demo Detective Game
-You can check out the demo game here:
+You can check out the demo game here: _to be soon..._
