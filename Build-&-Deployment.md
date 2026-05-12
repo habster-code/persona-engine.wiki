@@ -18,3 +18,5 @@ The final build includes:
   * `CharactersData/` (all character JSON files).
 
 At runtime, the `BackendSelection` detects the player’s hardware and copies the appropriate backend libraries next to the executable, ensuring the game runs with the best available performance (CPU, CUDA, or Vulkan). The other backends remain unused in `StreamingAssets`.
+
+`You can change the contents of the WorldInfo.txt files and the characters folder directly in the build. And even change the model.`
