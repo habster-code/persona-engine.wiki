@@ -6,6 +6,8 @@ You can install the plugin in one of two ways:
 
 After importing, a Persona Engine menu will appear in Unity's main menu.
 
+> **Important**: After importing the plugin, many errors may appear in the console. These errors are all related to missing dependencies, so they will disappear once the dependencies are installed.
+
 ### 📚Installation NuGetForUnity
 NuGetForUnity is required to install the dependencies needed for Persona Engine to work.
 
