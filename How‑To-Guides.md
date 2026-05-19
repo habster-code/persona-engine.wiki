@@ -1,7 +1,7 @@
 ## 🧠Model Settings
 The Model Settings window is where you configure the model and its runtime environment.
 ### 📥Adding LLM to the project
-1. Drag the .gguf file into this area ⬇.
+1. Drag the model file (.gguf) into the gray area ⬇.
 <img width="449" height="93" alt="image" src="https://github.com/user-attachments/assets/54a7df2a-07d4-4e8b-934d-f0871050a618" />
 
 2. Enter a new file name (if needed) and save the model – it will automatically be placed in the `Assets/StreamingAssets/Models` folder.
