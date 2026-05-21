@@ -28,7 +28,7 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web 9.0.9 
 * System.Text.Json 9.0.9 
 
-## 🚀Quick Setup
+## 🚀Quick Start
 After completing the installation, you can verify the plugin's functionality in a few minutes.
 1. Open **Persona Engine → Model Settings**.
 
