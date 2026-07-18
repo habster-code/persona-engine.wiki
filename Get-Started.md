@@ -37,8 +37,9 @@ In the new version, it is now possible to install specific components directly t
 The setup window opens automatically after adding the plugin to a new project. If the window **does not** open, go to `Tools -> Persona Engine -> Setup Dependencies`.
 
 You can choose what to install. If something is already present in your project, a **checkmark (✓)** will appear next to it.
-
 Nevertheless, the libraries from NuGetForUnity must be installed manually (see above).
+
+Click the install button at the bottom. After all components have been downloaded (including those installed manually), click the verification button.
 
 ## 🚀Quick Start
 After completing the installation, you can verify the plugin's functionality in a few minutes.
