@@ -29,10 +29,11 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web 9.0.9 
 * System.Text.Json 9.0.9 
 
-## Auto-installation components
+## ⚙️Auto-installation components
 In the new version, it is now possible to install specific components directly through the plugin itself, namely:
 * LLM.
 * NuGetForUnity.
+
 The setup window opens automatically after adding the plugin to a new project. If the window **does not** open, go to `Tools -> Persona Engine -> Setup Dependencies`.
 
 You can choose what to install. If something is already present in your project, a **checkmark (✓)** will appear next to it.
