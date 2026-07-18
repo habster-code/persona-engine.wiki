@@ -15,6 +15,7 @@ NuGetForUnity is required to install the dependencies needed for Persona Engine 
 
 1. Download NuGetForUnity from the [official repository](https://github.com/GlitchEnzo/NuGetForUnity).
 After importing, a NuGet menu will appear in Unity's main menu also.
+> Since 1.0.1v, NuGetForUnity is installed via the plugin's component installation window. However, if you prefer to install it manually and wish to stay informed about the author's updates, you can skip this step.
 2. Open **NuGet → Manage NuGet Packages** and install the dependencies in this list:
 * CommunityToolkit.HighPerformance 8.4.0
 * Microsoft.Bcl.AsyncInterfaces 10.0.3
@@ -27,6 +28,16 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Numerics.Tensors 9.0.9
 * System.Text.Encodings.Web 9.0.9 
 * System.Text.Json 9.0.9 
+
+## Auto-installation components
+In the new version, it is now possible to install specific components directly through the plugin itself, namely:
+* LLM.
+* NuGetForUnity.
+The setup window opens automatically after adding the plugin to a new project. If the window **does not** open, go to `Tools -> Persona Engine -> Setup Dependencies`.
+
+You can choose what to install. If something is already present in your project, a **checkmark (✓)** will appear next to it.
+
+Nevertheless, the libraries from NuGetForUnity must be installed manually (see above).
 
 ## 🚀Quick Start
 After completing the installation, you can verify the plugin's functionality in a few minutes.
