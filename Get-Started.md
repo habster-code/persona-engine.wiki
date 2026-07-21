@@ -29,7 +29,7 @@ After importing, a NuGet menu will appear in Unity's main menu also.
 * System.Text.Encodings.Web 9.0.9 
 * System.Text.Json 9.0.9 
 
-## ⚙️Auto-installation components
+### ⚙️Auto-installation components
 In the new version, it is now possible to install specific components directly through the plugin itself, namely:
 * LLM.
 * NuGetForUnity.
